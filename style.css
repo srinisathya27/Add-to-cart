@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    padding: 30px 0px;
+    /* background-color: #5987A1; */
+    /* border: 1px solid; */
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    .main{
+        display: flex;
+        flex-direction: column;
+        border: 1px solid gray;
+        /* flex-wrap: wrap; */
+        gap: 10px;
+        img{
+            width: 400px;
+            height: 500px;
+            overflow: hidden;
+            /* border-top-left-radius: 50px; */
+            /* border-top-right-radius: 50px; */
+        }
+        p{
+            text-align: center;
+            width: 400px;
+            font-size: 20px;
+        }
+        h4{
+            text-align: center;
+            font-size: 30px;
+        }
+        .m1{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            button{
+                width: 70px;
+                height: 30px;
+                border-radius: 20px;
+                border: none;
+                background-color: lightblue;
+                i{
+                    color:darkslategray;
+                }
+            }
+            gap: 10px;
+            h5{
+                color: rgb(87, 25, 63);
+            }
+        }
+        .b1{
+            width: 150px;
+            height: 40px;
+            border-radius: 20px;
+            margin-left: 125px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background-color: rgba(172, 255, 47, 0.54);
+            color: black;
+            font-weight: 700;
+            border: none;
+            i{
+                color:black;
+            }
+        }
+     
+    }
+}
+
+.pro{
+    height: 100px;
+    width: 400px;
+    background-color: #5987A1;
+    border: 1px solid;
+}
+.pro .data{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    img{
+        width: 100px;
+        height: 100px;
+    }
+}
